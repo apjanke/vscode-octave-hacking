@@ -81,7 +81,7 @@
 		"@vscode/test-electron": "^2.5.2",
 		"esbuild": "^0.15.7",
 		"eslint": "^8.23.1",
-		"glob": "^8.0.3",
+		"glob": "^14.0.6",
 		"log-symbols": "^5.1.0",
 		"mkdirp": "^1.0.4",
 		"mocha": "^12.0.0",
